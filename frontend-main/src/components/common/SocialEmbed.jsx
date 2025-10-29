@@ -259,7 +259,7 @@ if (url.includes("pinterest.com")) {
   if (url.includes("youtube.com") || url.includes("youtu.be")) {
     return (
       <ResponsiveEmbedWrapper aspectRatio="16/9">
-        <YouTubeEmbed url={url} width="100%" height="100%" />
+        <YouTubeEmbed url={url} width="100%"/>
       </ResponsiveEmbedWrapper>
     );
   }

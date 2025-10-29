@@ -1,4 +1,4 @@
-import React, { useState, useEffect,useRef  } from "react";
+import React, { useState, useEffect, useRef } from "react";
 import { useNavigate, useLocation } from "react-router-dom";
 import { useDispatch, useSelector } from "react-redux";
 import {
@@ -31,7 +31,7 @@ export default function Login() {
 
 
     // Verify impersonation token function
- 
+
     useEffect(() => {
         const siteKey = import.meta.env.VITE_APP_RECAPTCHA_SITE_KEY;
         if (!siteKey) {
@@ -73,31 +73,31 @@ export default function Login() {
     }, [location.search, navigate]);
 
     useEffect(() => {
-    if (client_id && !hasRedirected.current) { 
-        hasRedirected.current = true; 
+        if (client_id && !hasRedirected.current) {
+            hasRedirected.current = true;
 
-        let redirectPath = "/";
-        let successDescription = "Welcome back!";
+            let redirectPath = "/";
+            let successDescription = "Welcome back!";
 
-        if (user.role === "client") {
-            if (user.client_type) {
-                redirectPath = "/Home";
-                successDescription = "Welcome back! Redirecting to your dashboard.";
+            if (user.role === "client") {
+                if (user.client_type) {
+                    redirectPath = "/Home";
+                    successDescription = "Welcome back! Redirecting to your dashboard.";
 
-                showToast({
-                    title: "Already Signed In",
-                    description: successDescription,
-                    color: "success",
-                });
+                    showToast({
+                        title: "Already Signed In",
+                        description: successDescription,
+                        color: "success",
+                    });
 
-                setTimeout(() => {
-                    navigate(redirectPath);
-                }, 100);
-                    } 
+                    setTimeout(() => {
+                        navigate(redirectPath);
+                    }, 100);
+                }
+            }
+
         }
-        
-    }
-}, []);
+    }, []);
 
 
     const handleEmailChange = (e) => {
@@ -161,11 +161,11 @@ export default function Login() {
                     if (user.client_type) {
                         redirectPath = "/Home";
                         successDescription = "Welcome back! Redirecting to your dashboard.";
-                    } 
-                    else if(!user.username) {
+                    }
+                    else if (!user.username) {
                         redirectPath = "/claim-username";
                         successDescription = "Please claim your username.";
-                    }else {
+                    } else {
                         redirectPath = "/signup/SignupRoleForm";
                         successDescription = "Welcome back! Please select your role to continue.";
                     }
@@ -343,9 +343,8 @@ export default function Login() {
                         <div className="mt-6 space-y-4">
                             <div>
                                 <label
-                                    className={`block mb-1 text-xs ${
-                                        isEmailValid ? "text-gray-500" : "text-red-600"
-                                    }`}
+                                    className={`block mb-1 text-xs ${isEmailValid ? "text-gray-500" : "text-red-600"
+                                        }`}
                                 >
                                     Email address
                                 </label>
@@ -355,11 +354,10 @@ export default function Login() {
                                     onChange={handleEmailChange}
                                     placeholder="Enter email address"
                                     disabled={isLoading}
-                                    className={`w-full h-12 rounded-lg px-4 py-2 text-base outline-none transition-colors ${
-                                        isEmailValid
+                                    className={`w-full h-12 rounded-lg px-4 py-2 text-base outline-none transition-colors ${isEmailValid
                                             ? "bg-gray-100 text-gray-600"
                                             : "bg-red-50 text-gray-700"
-                                    } ${isLoading ? "opacity-50 cursor-not-allowed" : ""}`}
+                                        } ${isLoading ? "opacity-50 cursor-not-allowed" : ""}`}
                                 />
                                 {!isEmailValid && (
                                     <p className="text-red-600 text-xs mt-1">
@@ -369,9 +367,8 @@ export default function Login() {
                             </div>
                             <div>
                                 <label
-                                    className={`block mb-1 text-xs ${
-                                        isPasswordValid ? "text-gray-500" : "text-red-600"
-                                    }`}
+                                    className={`block mb-1 text-xs ${isPasswordValid ? "text-gray-500" : "text-red-600"
+                                        }`}
                                 >
                                     Password
                                 </label>
@@ -382,23 +379,20 @@ export default function Login() {
                                         onChange={handlePasswordChange}
                                         placeholder="Enter password"
                                         disabled={isLoading}
-                                        className={`w-full h-12 rounded-lg px-4 py-2 text-base outline-none transition-colors ${
-                                            isPasswordValid
+                                        className={`w-full h-12 rounded-lg px-4 py-2 text-base outline-none transition-colors ${isPasswordValid
                                                 ? "bg-gray-100 text-gray-600"
                                                 : "bg-red-50 text-gray-700"
-                                        } ${
-                                            isLoading ? "opacity-50 cursor-not-allowed" : ""
-                                        }`}
+                                            } ${isLoading ? "opacity-50 cursor-not-allowed" : ""
+                                            }`}
                                     />
                                     <button
                                         type="button"
                                         onClick={togglePasswordVisibility}
                                         disabled={isLoading}
-                                        className={`absolute right-3 top-1/2 transform -translate-y-1/2 ${
-                                            isLoading
+                                        className={`absolute right-3 top-1/2 transform -translate-y-1/2 ${isLoading
                                                 ? "opacity-50 cursor-not-allowed"
                                                 : "text-gray-500 hover:text-gray-700"
-                                        }`}
+                                            }`}
                                     >
                                         {showPassword ? (
                                             <svg
@@ -436,11 +430,10 @@ export default function Login() {
                             <button
                                 onClick={handleSignIn}
                                 disabled={isLoading}
-                                className={`w-full h-12 rounded-lg font-medium text-white transition-colors ${
-                                    isLoading
+                                className={`w-full h-12 rounded-lg font-medium text-white transition-colors ${isLoading
                                         ? "bg-gray-400 cursor-not-allowed"
                                         : "bg-[#605BFF] hover:bg-[#4f4bcc]"
-                                }`}
+                                    }`}
                             >
                                 {isLoading ? (
                                     <div className="flex items-center justify-center">
@@ -455,11 +448,10 @@ export default function Login() {
                                 <button
                                     onClick={handleForgotPassword}
                                     disabled={isLoading}
-                                    className={`text-[#605BFF] text-sm ${
-                                        isLoading
+                                    className={`text-[#605BFF] text-sm ${isLoading
                                             ? "opacity-50 cursor-not-allowed"
                                             : "hover:underline"
-                                    }`}
+                                        }`}
                                 >
                                     Forgot Password?
                                 </button>
@@ -470,11 +462,10 @@ export default function Login() {
                                     <button
                                         onClick={handleCreateAccount}
                                         disabled={isLoading}
-                                        className={`ml-1 text-sm text-[#605BFF] ${
-                                            isLoading
+                                        className={`ml-1 text-sm text-[#605BFF] ${isLoading
                                                 ? "opacity-50 cursor-not-allowed"
                                                 : "hover:underline"
-                                        }`}
+                                            }`}
                                     >
                                         Create New Account
                                     </button>
@@ -489,11 +480,10 @@ export default function Login() {
                                 <button
                                     onClick={handleGoogleSignIn}
                                     disabled={isLoading}
-                                    className={`w-full h-12 rounded-lg border border-gray-300 flex items-center justify-center text-gray-700 transition-colors ${
-                                        isLoading
+                                    className={`w-full h-12 rounded-lg border border-gray-300 flex items-center justify-center text-gray-700 transition-colors ${isLoading
                                             ? "opacity-50 cursor-not-allowed"
                                             : "hover:bg-gray-50"
-                                    }`}
+                                        }`}
                                 >
                                     <img
                                         src="/assets/Icons/Google.svg"

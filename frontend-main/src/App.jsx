@@ -85,9 +85,6 @@ const ExpiredProtectedRoute = ({ children }) => {
 
 
 
-
-
-
 function App() {
     const { client_id, username, fullName } = useSelector(
         (state) => state.auth
