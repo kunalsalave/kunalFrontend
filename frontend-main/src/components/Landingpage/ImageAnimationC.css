@@ -1,0 +1,50 @@
+
+.dashed-line {
+  stroke: black;
+  stroke-width: 2;
+  stroke-dasharray: 10 5; /* dash + gap */
+  stroke-dashoffset: 200; /* start offset (line length = height) */
+  animation: moveDashes 2s linear infinite; 
+}
+
+@keyframes moveDashes {
+  to {
+    stroke-dashoffset: 0; /* animate downward */
+  }
+}
+
+
+.logo-circle {
+  position: relative;
+  width: 108px;
+  height: 108px;
+  border-radius: 50%;
+  background: rgba(0, 0, 0, 0.55);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  z-index: 2;
+  overflow: hidden;
+  animation: throb 2.5s ease-in-out infinite;
+}
+
+/* logo SVG inside */
+.logo-svg {
+  width: 72px;
+  height: 72px;
+  pointer-events: none;
+  flex-shrink: 0;
+}
+
+@keyframes throb {
+  0%,
+  100% {
+    transform: scale(1);
+    box-shadow: 0 0 18px rgba(99, 62, 132, 0.3);
+  }
+  50% {
+    transform: scale(1.05);
+    box-shadow: 0 0 28px rgba(99, 62, 132, 0.45);
+  }
+}
+

@@ -1,0 +1,74 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Generator: Adobe Illustrator 24.1.2, SVG Export Plug-In . SVG Version: 6.00 Build 0)  -->
+<svg version="1.1" id="Layer_1" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" x="0px" y="0px"
+	 viewBox="0 0 498.7 498" enable-background="new 0 0 498.7 498" xml:space="preserve">
+<g>
+	<defs>
+		<rect id="SVGID_1_" x="0.7" width="497.3" height="497.3"/>
+	</defs>
+	<clipPath id="SVGID_2_">
+		<use xlink:href="#SVGID_1_"  overflow="visible"/>
+	</clipPath>
+	<g clip-path="url(#SVGID_2_)">
+		<g>
+			<defs>
+				<path id="SVGID_3_" d="M100.5,0h297.6C453.3,0,498,44.7,498,99.9v297.6c0,55.2-44.7,99.9-99.9,99.9H100.5
+					c-55.2,0-99.9-44.7-99.9-99.9V99.9C0.7,44.7,45.4,0,100.5,0z"/>
+			</defs>
+			<clipPath id="SVGID_4_">
+				<use xlink:href="#SVGID_3_"  overflow="visible"/>
+			</clipPath>
+			<g clip-path="url(#SVGID_4_)">
+				<g transform="matrix(1, 0, 0, 1, 44, 0)">
+					<g>
+						<defs>
+							<rect id="SVGID_5_" x="-44" width="498.7" height="497.3"/>
+						</defs>
+						<clipPath id="SVGID_6_">
+							<use xlink:href="#SVGID_5_"  overflow="visible"/>
+						</clipPath>
+						<g clip-path="url(#SVGID_6_)">
+							<g>
+								<defs>
+									<rect id="SVGID_7_" x="-43.3" width="497.3" height="497.3"/>
+								</defs>
+								<clipPath id="SVGID_8_">
+									<use xlink:href="#SVGID_7_"  overflow="visible"/>
+								</clipPath>
+								<g clip-path="url(#SVGID_8_)">
+									<g>
+										<defs>
+											<path id="SVGID_9_" d="M56.5,0h297.6C409.3,0,454,44.7,454,99.9v297.6c0,55.2-44.7,99.9-99.9,99.9H56.5
+												c-55.2,0-99.9-44.7-99.9-99.9V99.9C-43.3,44.7,1.4,0,56.5,0z"/>
+										</defs>
+										<clipPath id="SVGID_10_">
+											<use xlink:href="#SVGID_9_"  overflow="visible"/>
+										</clipPath>
+										<g clip-path="url(#SVGID_10_)">
+											<path fill="#FF66C4" d="M-43.3,0H454v497.3H-43.3V0z"/>
+										</g>
+									</g>
+								</g>
+							</g>
+						</g>
+					</g>
+				</g>
+			</g>
+		</g>
+	</g>
+</g>
+<g>
+	<defs>
+		<rect id="SVGID_11_" x="129.1" y="140.2" width="240.7" height="216.7"/>
+	</defs>
+	<clipPath id="SVGID_12_">
+		<use xlink:href="#SVGID_11_"  overflow="visible"/>
+	</clipPath>
+	<g clip-path="url(#SVGID_12_)">
+		<path fill="#FFFFFF" d="M326.8,140.2H171.9c-23.5,0-42.6,19.1-42.6,42.6v131.7c0,23.5,19.1,42.6,42.6,42.6h154.9
+			c23.5,0,42.6-19.1,42.6-42.6V182.8C369.4,159.4,350.3,140.2,326.8,140.2z M346.2,235.7L313,202.5c-4.4-4.4-11.5-4.6-16.1-0.3
+			l-57.2,53.1l-29-29c-4.4-4.4-11.5-4.6-16.1-0.3l-42.1,39.1v-82.3c0-10.7,8.7-19.4,19.4-19.4h154.9c10.7,0,19.4,8.7,19.4,19.4
+			V235.7z"/>
+	</g>
+</g>
+</svg>

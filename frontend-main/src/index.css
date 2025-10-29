@@ -1,0 +1,151 @@
+
+@import url('https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;600;700&family=Roboto:wght@400;500;700&family=Lato:wght@400;700&family=Open+Sans:wght@400;600;700&family=Poppins:wght@400;600;700&family=Merriweather:wght@400;700&family=Oswald:wght@400;700&family=Raleway:wght@400;700&family=Playfair+Display:wght@400;700&family=Quicksand:wght@400;700&family=Fira+Sans:wght@400;700&family=Rubik:wght@400;700&family=Nunito:wght@400;700&family=Muli:wght@400;700&family=DM+Sans:wght@400;700&family=Cabin:wght@400;700&family=Josefin+Sans:wght@400;700&display=swap');
+
+/* body {
+  font-family: 'Montserrat', 'Poppins', 'Merriweather', 'Oswald', 'Raleway', 'Playfair Display', 'Quicksand', 'Fira Sans', 'Rubik', 'Nunito', 'Muli', 'DM Sans', 'Cabin', 'Josefin Sans', 'Helvetica', 'Roboto', 'Lato', 'Open Sans', Arial, sans-serif;
+} */
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+
+/* Custom base styles */
+@layer base {
+  html {
+    scroll-behavior: smooth;
+  }
+  
+html {
+  font-size: clamp(14px, 1.2vw, 18px);
+}
+  h1, h2, h3, h4, h5, h6 {
+    @apply font-semibold;
+  }
+  
+  h1 {
+    @apply text-4xl md:text-5xl;
+  }
+  
+  h2 {
+    @apply text-3xl md:text-4xl;
+  }
+  
+  h3 {
+    @apply text-xl md:text-2xl;
+  }
+}
+
+/* Custom component styles */
+@layer components {
+  .btn {
+    @apply px-6 py-2 rounded-md transition-all duration-300;
+  }
+  
+  .btn-primary {
+    @apply bg-purple-500 text-white hover:bg-purple-600;
+  }
+  
+  .btn-secondary {
+    @apply border border-gray-300 text-gray-700 hover:bg-gray-50;
+  }
+  
+  .card {
+    @apply bg-white rounded-lg shadow-md overflow-hidden;
+  }
+  
+  .input {
+    @apply px-4 py-2 border border-gray-300 rounded-md focus:outline-none focus:ring-2 focus:ring-purple-500;
+  }
+}
+
+/* Animations */
+.animated-gradient {
+  background-size: 200% 200%;
+  animation: gradient 15s ease infinite;
+}
+
+
+
+@keyframes gradient {
+  0% {
+    background-position: 0% 50%;
+  }
+  50% {
+    background-position: 100% 50%;
+  }
+  100% {
+    background-position: 0% 50%;
+  }
+}
+
+@layer utilities {
+  .no-spinner::-webkit-outer-spin-button,
+  .no-spinner::-webkit-inner-spin-button {
+    -webkit-appearance: none;
+    margin: 0;
+  }
+
+  .no-spinner {
+    -moz-appearance: textfield;
+  }
+}
+
+.grecaptcha-badge {
+    visibility: hidden;
+}
+
+button:focus,
+a:focus {
+  outline: none !important;
+  box-shadow: none !important;
+}
+
+
+/* Hide scrollbar but keep scrolling */
+
+/* Chrome, Safari, Edge */
+::-webkit-scrollbar {
+  display: none;
+}
+
+/* Firefox */
+html {
+  scrollbar-width: none;
+}
+
+/* IE + old Edge */
+body {
+  -ms-overflow-style: none;
+}
+
+
+html, body {
+  overflow-x: hidden;
+}
+
+
+@font-face {
+  font-family: "Causten";
+  src: url("/fonts/causten-regular.otf") format("opentype");
+  font-weight: 400;
+  font-style: normal;
+}
+input[type="password"]::-ms-reveal,
+input[type="password"]::-ms-clear {
+  display: none;
+}
+input[type="password"]::-webkit-password-toggle-button {
+    -webkit-appearance: none;
+    appearance: none;
+    display: none;
+}
+
+a[data-pin-do], .pinterest-embed, .pinterest-embed iframe {
+  width: 100% !important;
+  max-width: 100% !important;
+  border: none !important;
+  margin: 0 auto !important;
+  display: block !important;
+}
+

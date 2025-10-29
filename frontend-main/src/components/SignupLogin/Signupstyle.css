@@ -1,0 +1,227 @@
+*{
+    padding:0px;
+    margin:0px;
+}
+
+.container{
+    display:flex;
+    padding:32px;
+    gap:24px;
+}
+
+.left{
+    /* display: flex; */
+    
+    width:50%;
+    /* background-color: pink; */
+    height:896px;
+}
+.logo{
+    width: 644px;
+    height:80px;
+    gap:10px;
+    padding:20px;
+
+}
+.right{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+    width:50%;
+    height:907px;
+    /* background-color:blue; */
+}
+
+
+.rimg{
+    width:644px;
+    height:907px;
+    border-radius: 20px;
+    background-color: grey;
+
+}
+
+/* .heading{
+    width: 644px;
+    height: 240px;
+    gap: 16px;
+    padding-top: 72px;
+    padding-right: 20px;
+    padding-bottom: 72px;
+    padding-left: 20px;
+
+} */
+
+
+/* .heading {
+    width: 644px;
+    height: 240px;
+    gap: 16px;
+    padding-top: 72px;
+    padding-right: 20px;
+    padding-bottom: 32px; 
+    padding-left: 20px;
+} */
+
+.heading {
+    width: 644px;
+    height: 240px;
+    gap: 16px;
+    padding-top: 72px;
+    padding-right: 20px;
+    padding-bottom: 16px; /* Reduced from 32px to 16px */
+    padding-left: 20px;
+}
+
+
+
+.head {
+    padding: 10px 20px; /* Reduced padding-top/bottom to minimize vertical space */
+    height: auto; /* Let content determine height */
+    font-family: 'Inter', sans-serif;
+    font-weight: 600;
+    font-size: 36px;
+    line-height: 40px;
+    letter-spacing: 0%;
+}
+
+.head2 {
+    width: 604px;
+    height: auto; /* Let content determine height */
+    font-family: 'Inter', sans-serif;
+    font-weight: 400;
+    font-size: 20px;
+    line-height: 40px;
+    letter-spacing: 0%;
+    vertical-align: middle;
+    padding-left: 20px;
+    padding-top: 0; /* Ensure no extra top padding */
+}
+
+/* .form{
+    width: 644px;
+    height: 576px;
+    gap: 24px;
+    padding-top: 64px;
+    padding-right: 20px;
+    padding-bottom: 64px;
+    padding-left: 20px;
+
+} */
+
+
+/* .form {
+    width: 644px;
+    height: 576px;
+    gap: 24px;
+    padding-top: 24px; 
+    padding-right: 20px;
+    padding-bottom: 64px;
+    padding-left: 20px;
+} */
+.form {
+    width: 644px;
+    height: 100px;
+    gap: 24px;
+    padding-top: 16px; 
+    padding-right: 20px;
+    padding-bottom: 64px;
+    padding-left: 20px;
+}
+.labelWrapper{
+    width: 644px;
+    padding-left: 20px;
+
+
+}
+
+.contentWrapper{
+    width: 604px;
+    height: 48px;
+    min-height: 32px;
+    border-radius: 12px;
+    padding-top: 8px;
+    padding-right: 6px;
+    padding-bottom: 8px;
+    padding-left: 6px;
+
+
+}
+
+.inp{
+    width: 604px;
+    height: 76px;
+    min-width: 116px;
+    
+
+}
+
+/* input{
+    border:none;
+    outline:none;
+    background-color: rgb(243, 240, 240);
+    padding-left: 25px;
+} */
+
+
+input {
+    width: 100%; 
+    height: 100%; 
+    border: none;
+    outline: none;
+    background-color: rgb(243, 240, 240);
+    padding-left: 25px; 
+    box-sizing: border-box; 
+}
+
+/* Optional: Remove focus outline for input */
+input:focus {
+    outline: none;
+    border: none;
+    box-shadow: none;
+}
+
+.descriptionWrapper{
+    width: 340px;
+    height: 24px;
+    padding: 4px;
+
+}
+
+.frame{
+    width: 604px;
+    height: 104px;
+    gap: 16px;
+
+
+}
+
+.btnframe{
+    width: 604px;
+    height: 48px;
+    gap: 8px;
+    border-radius: 14px;
+    padding-right: 24px;
+    margin-left: 40pxpx;
+    background-color: blue;
+    margin-left: 28px;
+
+}
+
+.text{
+    padding:30px;
+    color: rgb(196, 193, 193);
+}
+
+.notaccount{
+    margin-left: 30px;
+    display: flex;
+
+}
+
+.sbtn{
+    background-color: rgb(180, 241, 241);
+    color: rgb(14, 157, 234);
+    margin-left:5px;
+}

@@ -1,0 +1,5 @@
+/* S-shaped horizontal border for banner */
+.clip-s-shape {
+  /* Adjust width/height as needed for your design */
+  clip-path: path('M0,0 H100% V85 Q50% 100% 0 85 V0 Z');
+}

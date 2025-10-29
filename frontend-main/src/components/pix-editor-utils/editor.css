@@ -1,0 +1,24 @@
+/* editor.css */
+.editor-paragraph {
+  margin: 0;
+  padding: 0;
+}
+.editor-text-bold {
+  font-weight: bold;
+}
+.editor-text-italic {
+  font-style: italic;
+}
+.editor-text-underline {
+  text-decoration: underline;
+}
+.editor-input {
+  outline: none;
+}
+.editor-placeholder {
+  color: #999;
+  position: absolute;
+  top: 12px;
+  left: 12px;
+  pointer-events: none;
+}

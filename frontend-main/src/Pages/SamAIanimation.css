@@ -1,0 +1,155 @@
+     /* .string1 {
+  flex: 1;
+  height: 10px;
+  position: relative;
+  overflow: hidden;
+  background: rgba(241, 237, 237, 0.40);
+}
+
+.string1::before {
+  content: '';
+  position: absolute;
+  top: 0;
+  left: -100%;
+  width: 200%;
+  height: 10px; 
+  background: radial-gradient(circle at center, #ffffff 1.5px, transparent 1.6px) repeat-x;
+  background-size: 6px 10px;
+  background-position: center;
+  animation: flowRight 5s linear infinite;
+}
+
+@keyframes flowRight {
+  from { left: -100%; }
+  to   { left: 0%; }
+} 
+
+ */
+
+
+
+.string1,
+.string2 {
+  flex:1;
+  height: 10px; 
+  position: relative;
+  overflow: hidden;
+  background:
+    
+      rgba(241, 237, 237, 0.40)
+}
+.string2{
+  width: 20px;
+}
+
+.string1 {
+  
+  position: absolute;
+  right:430px;
+  top:400px;
+  width:300px;
+}
+
+.string2 {
+  margin-left:0px;
+  margin-top: 20px;
+}
+
+
+.string1::before,
+.string2::before {
+  content: '';
+  position: absolute;
+  top: 0;
+  left: -100%;
+  width: 200%;
+  height: 10px; 
+  background: radial-gradient(circle at center, #ffffff 1.5px, transparent 1.6px) repeat-x;   background-size: 6px 10px;
+  background-position: center;
+  animation: flowRight 5s linear infinite;
+}
+
+.vertical-wrapper {
+  position: absolute;
+  left: 520px;
+  top: 160px;
+  width: 108px;
+  height: 266px;
+  display: flex;
+  
+  align-items: center; 
+  pointer-events: none;
+  
+  
+}
+
+
+.vertical-dashed {
+  position: absolute;
+  left: 50%;
+  
+  
+  transform: translateX(-50%);
+  width: 10px;
+  height: 100%;
+  
+  background: radial-gradient(circle at center, #ffffff 1.5px, transparent 1.6px) repeat-y, 
+    rgba(241, 237, 237, 0.40); 
+  background-size: 10px 6px;
+  background-position: center 0;
+  animation: flowDown2 1.5s linear infinite;
+  z-index: 1;
+  
+  margin-right: 60px;
+}
+
+
+.logo-circle {
+  position: relative;
+  width: 108px;
+  height: 108px;
+  border-radius: 50%;
+  background: rgba(0, 0, 0, 0.55);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  z-index: 2;
+  overflow: hidden;
+  animation: throb 2.5s ease-in-out infinite;
+}
+
+
+.logo-svg {
+  width: 72px;
+  height: 72px;
+  pointer-events: none;
+  flex-shrink: 0;
+}
+
+
+
+
+.bg-dashed-gradient {
+  position: relative;
+  width: 7px; 
+  
+  background-image: radial-gradient(circle at 50% 50%, #ffffff 1.5px, transparent 1.6px);
+  background-size: 7px 6px;
+  background-repeat: repeat-y;
+  background-color: rgba(255, 255, 255, 0.15); 
+  border-radius: 9999px; 
+  animation: flowDown2 1.5s linear infinite;
+}
+
+.bg-dashed-gradient::before {
+  content: "";
+  position: absolute;
+  top: 0;
+  bottom: 0;
+  left: 50%;
+  transform: translateX(-50%); 
+  width: 7px; 
+  background-color: rgba(255, 255, 255, 0.15); 
+  border-radius: 9999px; 
+  z-index: -1; 
+}

@@ -1,0 +1,6 @@
+[data-focus="true"],
+[data-focus-visible="true"] {
+    outline: none !important;
+    box-shadow: none !important;
+    border-color: transparent !important;
+}

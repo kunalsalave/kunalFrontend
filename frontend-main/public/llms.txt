@@ -1,0 +1,27 @@
+## Homepage
+URL: https://socialaddress.ai/
+Summary: [Write a 1-2 sentence summary of the page, e.g., "SocialAddress.ai is a platform for managing social media addresses and profiles."]
+Full Text: [Paste the cleaned-up text from the page here. Keep it under 500-1000 words per section to avoid huge files.]
+
+## About Page
+URL: https://socialaddress.ai/about
+Summary: [Brief summary, e.g., "Details about the team and mission of SocialAddress.ai."]
+Full Text: [Pasted text.]
+
+## Signup Page
+URL: https://socialaddress.ai/signup
+Summary: [Summary, e.g., "Instructions for creating an account."]
+Full Text: [Pasted text, but omit any forms or passwords.]
+
+## Blog
+URL: https://socialaddress.ai/blog
+Summary: [Overall blog description, e.g., "Articles on social media tips, updated weekly."]
+Recent Posts:
+- Post Title 1: [Link] - [Summary or full excerpt].
+- Post Title 2: [Link] - [Summary or full excerpt].
+(Update this section when you add new posts.)
+
+## Pricing Page
+URL: https://socialaddress.ai/pricing
+Summary: [Summary, e.g., "Pricing plans for SocialAddress.ai services."]
+Full Text: [Pasted text, including plan details.]

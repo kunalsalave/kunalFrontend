@@ -1,0 +1,37 @@
+.cont1 {
+  padding: 30px;
+  display: flex;
+  flex-direction: column;
+  gap: 40px;
+  position: relative;
+}
+
+.main-row {
+  display: flex;
+  align-items: flex-start;
+  gap: 30px;
+  flex-wrap: wrap; /* allows stacking on small viewports */
+}
+
+.left-group,
+.flow-column,
+.right-group {
+  display: flex;
+  flex-direction: column;
+  flex: 1 1 0; /* allows them to shrink/grow */
+  min-width: 180px; /* adjust to avoid collapsing too small */
+}
+
+.flow-column {
+  align-items: center;
+  flex: 0 0 auto; /* keep its intrinsic width */
+}
+
+.vertical-wrapper {
+  position: relative; /* no absolute */
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  width: 108px;
+  gap: 12px;
+}

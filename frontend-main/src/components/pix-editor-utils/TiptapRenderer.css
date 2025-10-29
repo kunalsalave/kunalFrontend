@@ -1,0 +1,102 @@
+/* Tiptap Renderer Styles */
+.tiptap-renderer {
+  font-family: inherit;
+  line-height: 1.5;
+}
+
+.tiptap-renderer .ProseMirror {
+  outline: none;
+  border: none;
+  padding: 0;
+  margin: 0;
+}
+
+.tiptap-renderer p {
+  margin: 0.5em 0;
+  line-height: inherit;
+}
+
+.tiptap-renderer p:first-child {
+  margin-top: 0;
+}
+
+.tiptap-renderer p:last-child {
+  margin-bottom: 0;
+}
+
+.tiptap-renderer strong {
+  font-weight: bold;
+}
+
+.tiptap-renderer em {
+  font-style: italic;
+}
+
+.tiptap-renderer u {
+  text-decoration: underline;
+}
+
+.tiptap-renderer s {
+  text-decoration: line-through;
+}
+
+.tiptap-renderer code {
+  background-color: rgba(0, 0, 0, 0.1);
+  padding: 0.2em 0.4em;
+  border-radius: 0.25rem;
+  font-family: 'Courier New', monospace;
+  font-size: 0.9em;
+}
+
+.tiptap-renderer h1, 
+.tiptap-renderer h2, 
+.tiptap-renderer h3,
+.tiptap-renderer h4,
+.tiptap-renderer h5,
+.tiptap-renderer h6 {
+  font-weight: bold;
+  margin: 0.5em 0;
+  line-height: 1.2;
+}
+
+.tiptap-renderer h1 { font-size: 1.5em; }
+.tiptap-renderer h2 { font-size: 1.3em; }
+.tiptap-renderer h3 { font-size: 1.1em; }
+
+.tiptap-renderer ul, 
+.tiptap-renderer ol {
+  padding-left: 1rem;
+  margin: 0.5em 0;
+}
+
+.tiptap-renderer li {
+  margin: 0.25em 0;
+}
+
+.tiptap-renderer blockquote {
+  border-left: 3px solid #ddd;
+  padding-left: 1rem;
+  margin: 1rem 0;
+  font-style: italic;
+  color: #666;
+}
+
+.tiptap-renderer a {
+  color: inherit;
+  text-decoration: underline;
+}
+
+.tiptap-renderer a:hover {
+  opacity: 0.8;
+}
+
+/* Responsive text sizing */
+@media (max-width: 768px) {
+  .tiptap-renderer {
+    font-size: 0.9em;
+  }
+  
+  .tiptap-renderer h1 { font-size: 1.3em; }
+  .tiptap-renderer h2 { font-size: 1.2em; }
+  .tiptap-renderer h3 { font-size: 1.1em; }
+}

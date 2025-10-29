@@ -1,0 +1,106 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Generator: Adobe Illustrator 24.1.2, SVG Export Plug-In . SVG Version: 6.00 Build 0)  -->
+<svg version="1.1" id="Layer_1" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" x="0px" y="0px"
+	 viewBox="0 0 498.7 498" enable-background="new 0 0 498.7 498" xml:space="preserve">
+<g>
+	<defs>
+		<rect id="SVGID_1_" x="0.7" width="497.3" height="497.3"/>
+	</defs>
+	<clipPath id="SVGID_2_">
+		<use xlink:href="#SVGID_1_"  overflow="visible"/>
+	</clipPath>
+	<g clip-path="url(#SVGID_2_)">
+		<g>
+			<defs>
+				<path id="SVGID_3_" d="M100.5,0h297.6C453.3,0,498,44.7,498,99.9v297.6c0,55.2-44.7,99.9-99.9,99.9H100.5
+					c-55.2,0-99.9-44.7-99.9-99.9V99.9C0.7,44.7,45.4,0,100.5,0z"/>
+			</defs>
+			<clipPath id="SVGID_4_">
+				<use xlink:href="#SVGID_3_"  overflow="visible"/>
+			</clipPath>
+			<g clip-path="url(#SVGID_4_)">
+				<g transform="matrix(1, 0, 0, 1, 44, 0)">
+					<g>
+						<defs>
+							<rect id="SVGID_5_" x="-44" width="498.7" height="497.3"/>
+						</defs>
+						<clipPath id="SVGID_6_">
+							<use xlink:href="#SVGID_5_"  overflow="visible"/>
+						</clipPath>
+						<g clip-path="url(#SVGID_6_)">
+							<g>
+								<defs>
+									<rect id="SVGID_7_" x="-43.3" width="497.3" height="497.3"/>
+								</defs>
+								<clipPath id="SVGID_8_">
+									<use xlink:href="#SVGID_7_"  overflow="visible"/>
+								</clipPath>
+								<g clip-path="url(#SVGID_8_)">
+									<g>
+										<defs>
+											<path id="SVGID_9_" d="M56.5,0h297.6C409.3,0,454,44.7,454,99.9v297.6c0,55.2-44.7,99.9-99.9,99.9H56.5
+												c-55.2,0-99.9-44.7-99.9-99.9V99.9C-43.3,44.7,1.4,0,56.5,0z"/>
+										</defs>
+										<clipPath id="SVGID_10_">
+											<use xlink:href="#SVGID_9_"  overflow="visible"/>
+										</clipPath>
+										<g clip-path="url(#SVGID_10_)">
+											<path fill="#FF914D" d="M-43.3,0H454v497.3H-43.3V0z"/>
+										</g>
+									</g>
+								</g>
+							</g>
+						</g>
+					</g>
+				</g>
+			</g>
+		</g>
+	</g>
+</g>
+<g>
+	<defs>
+		<rect id="SVGID_11_" x="221.3" y="342.7" width="56" height="18.7"/>
+	</defs>
+	<clipPath id="SVGID_12_">
+		<use xlink:href="#SVGID_11_"  overflow="visible"/>
+	</clipPath>
+	<g clip-path="url(#SVGID_12_)">
+		<path fill="#FFFFFF" d="M222.3,343.5c4.4,10.6,14.8,18.1,27,18.1c12.2,0,22.6-7.5,27-18.1H222.3z"/>
+	</g>
+</g>
+<path fill="#FFFFFF" d="M333.9,292.5c-8.2-5.7-13.5-14.8-14.4-24.7l-4.6-49.6c-2.9-29.9-21.3-55.1-48-62.7v-0.7
+	c0-9.7-7.8-17.5-17.5-17.5c-9.7,0-17.5,7.8-17.5,17.5v0.7c-26.7,7.6-45.1,32.8-48,62.7l-4.6,49.6c-0.9,10-6.2,19-14.4,24.7
+	c-5.7,3.9-9.4,10.5-9.4,17.9c0,12.1,9.8,21.8,21.8,21.8h144.2c12.1,0,21.8-9.8,21.8-21.8C343.3,303,339.5,296.5,333.9,292.5z"/>
+<g>
+	<defs>
+		<rect id="SVGID_13_" x="312" y="136" width="48.8" height="80"/>
+	</defs>
+	<clipPath id="SVGID_14_">
+		<use xlink:href="#SVGID_13_"  overflow="visible"/>
+	</clipPath>
+	<g clip-path="url(#SVGID_14_)">
+		<path fill="#FFFFFF" d="M360.3,209.2l-0.8-8.7c-1.9-19.5-10-37.6-22.9-50.9c-4.6-4.7-9.7-8.8-15.2-12.2c-2.7-1.6-6.1-0.8-7.7,1.9
+			c-1.6,2.7-0.8,6.1,1.9,7.7c4.7,2.8,9,6.3,12.9,10.4c11.1,11.5,18.1,27.2,19.8,44.2l0.8,8.8c0.3,2.9,2.7,5.1,5.6,5.1
+			c0.2,0,0.3,0,0.5,0C358.4,215,360.6,212.3,360.3,209.2z"/>
+	</g>
+</g>
+<path fill="#FFFFFF" d="M301.3,163.7c3.3,2.1,6.3,4.6,9.1,7.5c8.9,9.3,14.6,22,15.9,35.7l0.9,9.6c0.3,2.9,2.7,5.1,5.6,5.1
+	c0.2,0,0.4,0,0.5,0c3.1-0.3,5.3-3,5.1-6.1l-0.9-9.6c-1.6-16.3-8.3-31.4-19-42.4c-3.4-3.5-7.1-6.6-11.1-9.2c-2.6-1.7-6.1-0.9-7.7,1.7
+	C297.9,158.5,298.7,162,301.3,163.7z"/>
+<g>
+	<defs>
+		<rect id="SVGID_15_" x="138.1" y="136" width="48.6" height="80"/>
+	</defs>
+	<clipPath id="SVGID_16_">
+		<use xlink:href="#SVGID_15_"  overflow="visible"/>
+	</clipPath>
+	<g clip-path="url(#SVGID_16_)">
+		<path fill="#FFFFFF" d="M183,146.9c2.6-1.6,3.5-5,1.9-7.7c-1.6-2.7-5.1-3.5-7.7-1.9c-5.5,3.3-10.6,7.4-15.2,12.2
+			c-12.9,13.4-21,31.4-22.9,50.9l-0.8,8.7c-0.3,3.1,2,5.8,5.1,6.1c0.2,0,0.3,0,0.5,0c2.9,0,5.3-2.2,5.6-5.1l0.8-8.7l0-0.1
+			c1.6-17,8.7-32.6,19.8-44.2C174,153.3,178.3,149.8,183,146.9z"/>
+	</g>
+</g>
+<path fill="#FFFFFF" d="M180.2,163.4c-10.7,11.1-17.4,26.2-19,42.5l-0.9,9.6c-0.3,3.1,2,5.8,5.1,6.1c0.2,0,0.4,0,0.5,0
+	c2.9,0,5.3-2.2,5.6-5.1l0.9-9.5c1.3-13.8,7-26.5,15.9-35.7c2.8-2.9,5.8-5.4,9.1-7.5c2.6-1.7,3.4-5.1,1.7-7.7
+	c-1.7-2.6-5.1-3.4-7.8-1.7C187.3,156.8,183.6,159.9,180.2,163.4z"/>
+</svg>
